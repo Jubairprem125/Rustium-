@@ -1,0 +1,8 @@
+id = "rustium"
+name = "Rustium"
+version = "1.0.1"
+description = "Sodium-style graphics & Sodium Extra UI for Creeper Launcher with p90 FPS stabilizer, dynamic resolution, and big-farm redstone/hopper/piston anti-freeze optimization."
+authors = ["Rustium"]
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
